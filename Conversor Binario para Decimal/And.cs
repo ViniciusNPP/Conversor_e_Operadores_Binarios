@@ -6,13 +6,17 @@ using System.Threading.Tasks;
 
 namespace Conversor_Binario_para_Decimal
 {
-    internal class And : Binarios
+    internal class And : Binarios, IBinarioOperacao
     {
         private bool validez = false;
         private string binario1 = "";
         private string binario2 = "";
 
-        public bool Validez { get; private set; }
+        public bool Validez 
+        { 
+            get { return validez; } 
+            private set { validez = value; } 
+        }
 
         public string Binario1
         {
@@ -54,7 +58,7 @@ namespace Conversor_Binario_para_Decimal
                     else resultado += '0';
                 }
             }
-            Console.WriteLine($"Resultado: {resultado}");
+            Console.WriteLine($"\n{Binario1} AND {Binario2} = {resultado}\n");
             validez = false;
         }
     }

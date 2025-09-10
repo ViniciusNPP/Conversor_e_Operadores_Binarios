@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Conversor Binario para Decimal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c0d4bf030bf6850c6771e004053762e535f6cff")]
 [assembly: System.Reflection.AssemblyProductAttribute("Conversor Binario para Decimal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Conversor Binario para Decimal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -12,3 +12,4 @@ C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario par
 C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.pdb
 C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.genruntimeconfig.cache
 C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\ref\Conversor Binario para Decimal.dll
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.sourcelink.json
