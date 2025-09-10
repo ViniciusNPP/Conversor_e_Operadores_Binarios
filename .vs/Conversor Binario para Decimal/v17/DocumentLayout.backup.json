@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|c:\\users\\rapos\\source\\repos\\conversor binario para decimal\\conversor binario para decimal\\painel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|solutionrelative:conversor binario para decimal\\painel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|c:\\users\\rapos\\source\\repos\\conversor binario para decimal\\conversor binario para decimal\\and.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|solutionrelative:conversor binario para decimal\\and.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|c:\\users\\rapos\\source\\repos\\conversor binario para decimal\\conversor binario para decimal\\conversor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|solutionrelative:conversor binario para decimal\\conversor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|c:\\users\\rapos\\source\\repos\\conversor binario para decimal\\conversor binario para decimal\\our.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|solutionrelative:conversor binario para decimal\\our.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|c:\\users\\rapos\\source\\repos\\conversor binario para decimal\\conversor binario para decimal\\binarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|solutionrelative:conversor binario para decimal\\binarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|c:\\users\\rapos\\source\\repos\\conversor binario para decimal\\conversor binario para decimal\\xur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20E41164-6524-4C0D-A684-E96DCCCCD08D}|Conversor Binario para Decimal\\Conversor Binario para Decimal.csproj|solutionrelative:conversor binario para decimal\\xur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Binarios.cs",
+              "DocumentMoniker": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Binarios.cs",
+              "RelativeDocumentMoniker": "Conversor Binario para Decimal\\Binarios.cs",
+              "ToolTip": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Binarios.cs",
+              "RelativeToolTip": "Conversor Binario para Decimal\\Binarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:58:33.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Conversor.cs",
+              "DocumentMoniker": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Conversor.cs",
+              "RelativeDocumentMoniker": "Conversor Binario para Decimal\\Conversor.cs",
+              "ToolTip": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Conversor.cs",
+              "RelativeToolTip": "Conversor Binario para Decimal\\Conversor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T02:57:10.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "And.cs",
+              "DocumentMoniker": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\And.cs",
+              "RelativeDocumentMoniker": "Conversor Binario para Decimal\\And.cs",
+              "ToolTip": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\And.cs",
+              "RelativeToolTip": "Conversor Binario para Decimal\\And.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwDgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:46:38.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Our.cs",
+              "DocumentMoniker": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Our.cs",
+              "RelativeDocumentMoniker": "Conversor Binario para Decimal\\Our.cs",
+              "ToolTip": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Our.cs",
+              "RelativeToolTip": "Conversor Binario para Decimal\\Our.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:46:49.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Xur.cs",
+              "DocumentMoniker": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Xur.cs",
+              "RelativeDocumentMoniker": "Conversor Binario para Decimal\\Xur.cs",
+              "ToolTip": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Xur.cs",
+              "RelativeToolTip": "Conversor Binario para Decimal\\Xur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T04:46:59.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Painel.cs",
+              "DocumentMoniker": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Painel.cs",
+              "RelativeDocumentMoniker": "Conversor Binario para Decimal\\Painel.cs",
+              "ToolTip": "C:\\Users\\rapos\\source\\repos\\Conversor Binario para Decimal\\Conversor Binario para Decimal\\Painel.cs*",
+              "RelativeToolTip": "Conversor Binario para Decimal\\Painel.cs*",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwFQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T02:55:43.201Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

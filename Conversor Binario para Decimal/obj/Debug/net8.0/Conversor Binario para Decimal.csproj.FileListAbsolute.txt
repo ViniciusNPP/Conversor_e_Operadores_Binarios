@@ -1,0 +1,14 @@
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\bin\Debug\net8.0\Conversor Binario para Decimal.exe
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\bin\Debug\net8.0\Conversor Binario para Decimal.deps.json
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\bin\Debug\net8.0\Conversor Binario para Decimal.runtimeconfig.json
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\bin\Debug\net8.0\Conversor Binario para Decimal.dll
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\bin\Debug\net8.0\Conversor Binario para Decimal.pdb
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.AssemblyInfoInputs.cache
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.AssemblyInfo.cs
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.csproj.CoreCompileInputs.cache
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.dll
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\refint\Conversor Binario para Decimal.dll
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.pdb
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\Conversor Binario para Decimal.genruntimeconfig.cache
+C:\Users\rapos\source\repos\Conversor Binario para Decimal\Conversor Binario para Decimal\obj\Debug\net8.0\ref\Conversor Binario para Decimal.dll
